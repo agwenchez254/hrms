@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Layered payroll documents sealed with a verified checkmark">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2a1f"/><stop offset="0.55" stop-color="#0a1912"/><stop offset="1" stop-color="#060e0a"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.35" r="0.55"><stop offset="0" stop-color="#2f9e6a" stop-opacity="0.28"/><stop offset="1" stop-color="#2f9e6a" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#a7f3d0" stroke-opacity="0.06"/></pattern>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f7f5"/><stop offset="1" stop-color="#dfe8e3"/></linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="28" stdDeviation="26" flood-color="#000" flood-opacity="0.45"/></filter>
+  </defs>
+  <rect width="1200" height="1600" fill="url(#bg)"/>
+  <rect width="1200" height="1600" fill="url(#grid)"/>
+  <rect width="1200" height="1600" fill="url(#glow)"/>
+
+  <!-- back sheet: bank file -->
+  <g transform="translate(300 250) rotate(-7)" filter="url(#soft)">
+    <rect width="560" height="700" rx="18" fill="#12251c" stroke="#a7f3d0" stroke-opacity="0.14"/>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="15" fill="#7fb69a" fill-opacity="0.85">
+      <text x="36" y="56">PAY-2026-12   BATCH 0047</text>
+      <text x="36" y="104">L12-A1  E003  KCB        1100000003   96,412.50</text>
+      <text x="36" y="136">L13-A1  E004  CO-OP      1100000004   54,318.20</text>
+      <text x="36" y="168">L14-A1  E005  NCBA       1100000005   41,207.85</text>
+      <text x="36" y="200">L15-A1  E002  EQUITY     1100000002  147,990.10</text>
+      <text x="36" y="232">L16-A1  E001  KCB        1100000001  203,774.65</text>
+      <text x="36" y="264">L17-A1  E007  KCB        1100000007   78,655.40</text>
+    </g>
+    <rect x="36" y="320" width="488" height="1" fill="#a7f3d0" fill-opacity="0.15"/>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#7fb69a" fill-opacity="0.6">
+      <text x="36" y="356">SHA-256</text>
+      <text x="36" y="384">9f2c71ab04e8d6c35b1a7e90f4d2c86ab31e5d07</text>
+      <text x="36" y="408">c4a8f10e92b7d35c6e0a1f48b9d27c3e65a01b8d</text>
+    </g>
+  </g>
+
+  <!-- front sheet: payslip -->
+  <g transform="translate(250 430) rotate(3)" filter="url(#soft)">
+    <rect width="600" height="780" rx="20" fill="url(#paper)"/>
+    <rect x="40" y="44" width="40" height="40" rx="10" fill="#14532d"/>
+    <text x="60" y="73" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="20" font-weight="700" fill="#f4f7f5">K</text>
+    <text x="96" y="62" font-family="Geist, system-ui, sans-serif" font-size="17" font-weight="600" fill="#18211d">Payslip, December 2026</text>
+    <text x="96" y="84" font-family="Geist, system-ui, sans-serif" font-size="13" fill="#5b6b63">Alice Njeri  ·  E003</text>
+    <g font-family="ui-monospace, Consolas, monospace" font-size="16" fill="#26332d">
+      <text x="40" y="168" font-family="Geist, system-ui, sans-serif" font-size="12" fill="#5b6b63" letter-spacing="1.4">EARNINGS</text>
+      <text x="40" y="204">Basic salary</text><text x="560" y="204" text-anchor="end">85,000.00</text>
+      <text x="40" y="238">House allowance</text><text x="560" y="238" text-anchor="end">15,000.00</text>
+      <text x="40" y="276" font-weight="700">Gross pay</text><text x="560" y="276" text-anchor="end" font-weight="700">100,000.00</text>
+      <text x="40" y="334" font-family="Geist, system-ui, sans-serif" font-size="12" fill="#5b6b63" letter-spacing="1.4">DEDUCTIONS</text>
+      <text x="40" y="370">NSSF</text><text x="560" y="370" text-anchor="end">6,000.00</text>
+      <text x="40" y="404">SHIF</text><text x="560" y="404" text-anchor="end">2,750.00</text>
+      <text x="40" y="438">Housing levy</text><text x="560" y="438" text-anchor="end">1,500.00</text>
+      <text x="40" y="472">PAYE</text><text x="560" y="472" text-anchor="end">19,308.35</text>
+    </g>
+    <rect x="40" y="510" width="520" height="1.5" fill="#14532d" fill-opacity="0.25"/>
+    <text x="40" y="560" font-family="Geist, system-ui, sans-serif" font-size="15" font-weight="600" fill="#18211d">Net pay</text>
+    <text x="560" y="562" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="30" font-weight="700" fill="#14532d">KES 70,441.65</text>
+    <g transform="translate(40 620)">
+      <rect width="250" height="70" rx="12" fill="#14532d" fill-opacity="0.08" stroke="#14532d" stroke-opacity="0.25"/>
+      <text x="18" y="30" font-family="Geist, system-ui, sans-serif" font-size="12" fill="#3d5a4b" letter-spacing="1.2">CHECKER</text><text x="18" y="54" font-family="Geist, system-ui, sans-serif" font-size="15" font-weight="600" fill="#14532d">Signed</text>
+      <rect x="270" width="250" height="70" rx="12" fill="#14532d" fill-opacity="0.08" stroke="#14532d" stroke-opacity="0.25"/>
+      <text x="288" y="30" font-family="Geist, system-ui, sans-serif" font-size="12" fill="#3d5a4b" letter-spacing="1.2">APPROVER</text><text x="288" y="54" font-family="Geist, system-ui, sans-serif" font-size="15" font-weight="600" fill="#14532d">Signed</text>
+    </g>
+  </g>
+
+  <!-- verified seal -->
+  <g transform="translate(790 330)" filter="url(#soft)">
+    <circle r="74" fill="#14532d"/><circle r="74" fill="none" stroke="#86efac" stroke-opacity="0.45" stroke-width="2"/>
+    <circle r="60" fill="none" stroke="#86efac" stroke-opacity="0.25" stroke-dasharray="3 7" stroke-width="2"/>
+    <path d="M-28 2 L-8 24 L30 -22" fill="none" stroke="#f0fdf4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
